@@ -1,0 +1,34 @@
+chrom,region,variant_id,returned_records,matched,query_ok,warning_or_error
+1,chr1:10390-10390,1:10390:CCCCTAACCC:C,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr1.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+2,chr2:10000-10000,HGSV_19733,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr2.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+3,chr3:11817-11817,3:11817:G:T,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+4,chr4:10000-10000,HGSV_57130,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+5,chr5:10470-10470,5:10470:A:T,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr5.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+6,chr6:64157-64157,6:64157:TC:T,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr6.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+7,chr7:16867-16867,7:16867:TACCCTAACC:T,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+8,chr8:61600-61600,8:61600:T:C,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr8.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+9,chr9:10421-10421,9:10421:C:CGGCG,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+10,chr10:10337-10337,10:10337:C:CTAACCCTAA,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+11,chr11:70257-70257,11:70257:A:G,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr11.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+12,chr12:10598-10598,12:10598:A:C,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+13,chr13:16000187-16000187,13:16000187:C:T,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr13.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+14,chr14:16022747-16022747,14:16022747:G:C,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+15,chr15:17000000-17000000,HGSV_197242,2,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr15.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+16,chr16:10112-10112,16:10112:G:A,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+17,chr17:80306-80306,17:80306:AAAC:A,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+18,chr18:10000-10000,HGSV_220933,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr18.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+19,chr19:60729-60729,19:60729:C:T,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A
+20,chr20:60137-60137,20:60137:T:C,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr20.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+21,chr21:5030578-5030578,21:5030578:C:T,1,True,True,"[W::hts_idx_load3] The index file is older than the data file: data\raw\1kGP_high_coverage_Illumina.chr21.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi
+[W::bcf_hdr_check_sanity] AC should be declared as Number=A"
+22,chr22:10519265-10519265,22:10519265:CA:C,1,True,True,[W::bcf_hdr_check_sanity] AC should be declared as Number=A

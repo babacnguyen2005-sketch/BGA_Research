@@ -1,0 +1,49 @@
+{
+    "Trang_thai": "DA_KIEM_CHUNG",
+    "Nguong_MAC": 5,
+    "So_NST": 22,
+    "Tong_SNP": 60349444,
+    "So_SNP_giu_theo_fold": {
+        "1": 27746115,
+        "2": 27731910,
+        "3": 27732538,
+        "4": 27762268,
+        "5": 27742306
+    },
+    "So_SNP_theo_so_fold": {
+        "0": 30321643,
+        "1": 438380,
+        "2": 1290477,
+        "3": 1794122,
+        "4": 2210673,
+        "5": 24294149
+    },
+    "SHA256_checkpoint": {
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr1_checkpoint.json": "eeb8638469843b3fa86d5e9aff5f9833416f154396f23b2bf0a96d159b5de935",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr2_checkpoint.json": "4f61a6555233b508e5419c748a0eb824006037ee7cab9f80fc166cf6f34aa0ca",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr3_checkpoint.json": "17c94bfe3a49958f00f93f5bd406bb4ee0885f5f31983264b62de92b3e0e4ffb",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr4_checkpoint.json": "e9f8c38da4b6b17797d690dc8c737e6fb5bd79768099f527e4fd265176eb5f90",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr5_checkpoint.json": "747f3dfdd00e1541f04e538074af96b24aae78c885de3a34927b06505a9b6c3b",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr6_checkpoint.json": "b08dc004a5ba0572487c8718443e58ce42cd2c496df8e3f502d498099060806f",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr7_checkpoint.json": "9b60a7db39cb8bf0508a03f47da3ab036df38a43d54e2ba10ef2805f5e3ed8f3",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr8_checkpoint.json": "84b5f79f1f3120ba5fce6dfebb92bd889858f5807cf9e9c1edbc4c097cc353d2",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr9_checkpoint.json": "647a1d8b8b59b0a830f052c85934dd0641107340f901c90204765dc59c417e5d",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr10_checkpoint.json": "3c88b7c932edfd30d0188ef2d775a043adc3946a5d9010a2c462dbaeb87ca390",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr11_checkpoint.json": "020c3f86d751193ce3a7e8af5e186f1e54e273cfcb08d93457a10d6bc355f043",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr12_checkpoint.json": "2abc3acf91c3647c55ac6ba23f16081e5b89b108f0d1d9e8a9c3be7553c0efea",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr13_checkpoint.json": "c9d0e511e5c4467dbe535c909c8a45515cffbabdc177a0fed4f333d53cf02e19",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr14_checkpoint.json": "7d39b561621d3f81569736b12ea3bf979864c7a83c51440c98941779f02f7323",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr15_checkpoint.json": "d1fd9798e87b687f3231ca2f636bd5fdbd690b7f79c975225c8ae39163f4a6f5",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr16_checkpoint.json": "db6bdf63425948b6c742c6bd5b6e8fc82b441807f38d2229ff91480f9b78dda1",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr17_checkpoint.json": "a70612c74fff92595c9b53b08d6aecd1e8b84ba8f5f4da21b10562b1819a4aae",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr18_checkpoint.json": "81bcb66a574a9c971a61178fac1536c2e198a8e4d18e9911b94989dbfdc7a13b",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr19_checkpoint.json": "5cd4c728f6f1fa3382bee2c5fd331a14b4a87a3ae1e7a4373d06a63d4c7e9ec7",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr20_checkpoint.json": "0930c107604cf8d13fb8ae50b23106d2c0b50ce98b346190225a306387a68b9a",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr21_checkpoint.json": "7fce8474fcf2a7d83cf96ce6a4ee3e3736fd0d784cc3b2f4c33d56a428d345d3",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/chr22_checkpoint.json": "00f6c84e6e4ffc2e0fffcd9abaf432e45d48de96b4c9954a83696bed9ffb1004"
+    },
+    "SHA256_dau_ra": {
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/jaccard_genome.csv": "70d3ad76bc46a2449e43f83afe563a2e3c4c7c4894b1a8ddb4c57848fd60274e",
+        "data/processed/qc_genome/maf_mac/mac5_khao_sat/do_on_dinh_genome.csv": "d4e2e3b796ad3550a30c5d76a70e769809aa8d6816bbf303856f45c7268a797f"
+    }
+}

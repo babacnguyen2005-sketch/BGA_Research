@@ -1,0 +1,249 @@
+{
+    "Trang_thai": "DA_CO_DINH",
+    "GenomeBuild": "GRCh38",
+    "So_ca_the": 3202,
+    "So_nhom_gia_dinh": 1849,
+    "So_population": 26,
+    "So_superpopulation": 5,
+    "Train": {
+        "So_ca_the": 2561,
+        "So_nhom_gia_dinh": 1480
+    },
+    "Test": {
+        "So_ca_the": 641,
+        "So_nhom_gia_dinh": 369
+    },
+    "Train_test_seed": 2,
+    "Train_test_fold": 2,
+    "CV_seed": 0,
+    "So_CV_fold": 5,
+    "Nguong_kinship": 0.0884,
+    "So_cap_king_khac_tap": 0,
+    "So_cap_king_khac_fold": 0,
+    "Chi_so_danh_gia_chinh_de_xuat": "Macro F1",
+    "Quy_tac": {
+        "Su_dung_test_de_loc_SNP": false,
+        "Su_dung_test_de_chon_AIM": false,
+        "Su_dung_test_de_toi_uu_ML": false,
+        "Fit_tien_xu_ly_tren_fold_training": true,
+        "So_SNP_cuoi_cung": "Xac_dinh_bang_thuc_nghiem",
+        "Nested_CV": "Chua_thiet_ke"
+    },
+    "SHA256_file_dau_vao": {
+        "data/processed/metadata_3202_king_groups.csv": "99c80d84e8885af3b189a161686f3b88e26df670a2b55010b36b6126bd91e1d2",
+        "data/processed/king/cac_cap_king_gan.csv": "4fd4f8a31da12792be68a218319421041db533a33e77f4dc6a4543ec5659cc6c",
+        "data/processed/splits/chia_du_lieu_du_kien.csv": "67371879b58ee6b4c055e2474f48ea1d7d3d7ccda669e55c399ca7859412fc2a",
+        "data/processed/splits/thu_nghiem_100_phuong_an_split.csv": "7751c424206e8b63c65b568ee953fa4a4827cab6c53dc9ce5176d0e7948a4863",
+        "data/processed/splits/chia_train_test.csv": "39bd83048ef33370ef52caced98aba97a2430083de4ab4067cfe75365c0118a4",
+        "data/processed/splits/train_samples.txt": "34312ab626566dbddb81468f1ae3ee6ce393e9a383baa412bafa684b8d7b59b4",
+        "data/processed/splits/test_samples.txt": "c5622a1eabf4b78cb361024ab32f3df8ba5fec21a50207cda11bd9144fdb4117",
+        "data/processed/splits/cv_folds.csv": "33eb557ec430639b329c90f5405b4655e4c43b447f971c8410ac4d6927f2b4e7",
+        "data/processed/splits/bao_cao_cv_folds.csv": "81b30e6d41223e8f34dcb480246836b188f141e75bca1c1b3cbe3c60ef533f02",
+        "data/processed/splits/phan_bo_cv_population.csv": "007499fdc45ad83bfb7ec4a1a6d8f0e03327759f732f79ab3f0cda8c7fba2867",
+        "data/processed/splits/thu_nghiem_cv_seeds.csv": "778720dc13fd866c012ab14be0b519af909b91b8f8db0426a4a7d8029acb7d1e",
+        "data/processed/splits/cau_hinh_split.json": "e60fb3e908f14ae2832e3db1cb949bddfa4b4714770b7c41505b10babb4d04ac",
+        "data/processed/splits/cau_hinh_cv.json": "6a4059355141c7bb7acc07d3b29e5594d122de3c3ac09460443e0ce50fca16a7",
+        "data/processed/splits/bao_cao_kiem_chung_train_test.json": "786ab32d46be27f112075aa1d4cb5ac16b8919c195518940a32cb81e8475c2bf"
+    },
+    "SHA256_danh_sach_CV": {
+        "cv_samples/fold_1_train.txt": "e0a09e993c534ba43b3247210c309f7e1a1e94b82e5ec00a143825b587447ddd",
+        "cv_samples/fold_1_validation.txt": "5a5521fc0c3f653fc81ed54d49b27fbde8d85ee8a4f342d1e8acaa178cc51839",
+        "cv_samples/fold_2_train.txt": "28235151ba2dfa4a885c5947715a7223e3ee53b9240be4640a7bdb4d0c545295",
+        "cv_samples/fold_2_validation.txt": "1033e62893105858e2dc53606916ec8f2ec755f59f7a4aacca8825e0fccce488",
+        "cv_samples/fold_3_train.txt": "a147ded26926137f01e5643f6bce22851533d3bf08816562d397c75152af4301",
+        "cv_samples/fold_3_validation.txt": "5467931bbfa041da1df9d67f17a7845cf43669243695d47ae5e15b355a46a3a9",
+        "cv_samples/fold_4_train.txt": "7051061d2445b7c94ecd51d72b3dcc453371b69457e9d5d4df599471a1464c33",
+        "cv_samples/fold_4_validation.txt": "530350688bd327444aedda095b70171ea028f4f854716776e0da1c911456f8a5",
+        "cv_samples/fold_5_train.txt": "a079f8f89f4ffa7ce2802e3ce24df3dce45662f8b164e65afd9d89fe06779466",
+        "cv_samples/fold_5_validation.txt": "0644ac3f1d314b582211e7337678d4a166f57c25371cc8615c1910963db97557"
+    },
+    "QC_cau_truc": {
+        "Trang_thai": "DA_CO_DINH",
+        "Phuong_an": 2,
+        "Nhom_giu": [
+            "A",
+            "B1"
+        ],
+        "Nhom_loai": [
+            "C"
+        ],
+        "Nhom_khong_phat_sinh": [
+            "B2"
+        ],
+        "Nguong_ban_dau_pct": 2.0,
+        "Quyet_dinh": "Xem_xet_thu_cong_sau_kiem_ke",
+        "Ly_do": "Giu SNP B1 vi chua co bang chung can loai toan bo. Loai nhom C de tranh nhieu SNP record tai cung locus.",
+        "So_SNP_ban_dau": 61599150,
+        "So_SNP_loai": 1249706,
+        "So_SNP_giu": 60349444,
+        "Ty_le_loai_pct": 2.0287715009054508,
+        "Pham_vi": [
+            "Train",
+            "CV",
+            "Test"
+        ],
+        "Nhanh_nghien_cuu": "Xay_dung_panel_BGA",
+        "Ap_dung_cho_benchmark_panel": false,
+        "Panel_anh_huong": {
+            "rs10954737": {
+                "rsid": "rs10954737",
+                "VariantID": "7:83903731:T:C",
+                "Nhan": "C",
+                "Gabara5": "0",
+                "Kidd55": "0",
+                "Seldin128": "1"
+            },
+            "rs1503767": {
+                "rsid": "rs1503767",
+                "VariantID": "12:118451683:T:G",
+                "Nhan": "C",
+                "Gabara5": "0",
+                "Kidd55": "0",
+                "Seldin128": "1"
+            }
+        },
+        "SHA256_file": {
+            "data/processed/qc_genome/cau_truc/snp_loai_cau_truc.txt": "437e735c1d2c118d47f2727068d8a6259663bf607259700cad9a78cecab6133b",
+            "data/processed/qc_genome/cau_truc/snp_loai_cau_truc.tsv": "ce8702d707f39ce5edad54f97da0d03c2f7f4fb3e3cfd3b0a06fd496a26c76e1",
+            "data/processed/qc_genome/cau_truc/quy_tac_loc_cau_truc_v2.json": "b7e60ea99c533bc4e87fc9d2e8de60fa53141f6ed2946c9418a15bae3fc77896",
+            "data/processed/qc_genome/cau_truc/tong_hop_cau_truc_genome.json": "6183b755453fc2d409382c85dda2cd047e6b713f2177bd310f78e340562d69bf",
+            "data/processed/panels/manifest_ket_hop170_chinh_thuc.csv": "f009df1446b75e52c7e68f3813faea5ba29f64019f5b14976597ea8f7600a171",
+            "scripts/10_qc_genome/khoa_bo_loc_cau_truc.py": "4dffee43f0ef32d5c7587afb683cedabdb2b6104f9d03322f400537644bd1dff"
+        },
+        "SHA256_bao_cao_NST": {
+            "data/processed/qc_genome/cau_truc/chr1_kiem_ke.json": "05287113551bb7bb449e6a006f5135629935132e5f07be6307333b1b46e50dbf",
+            "data/processed/qc_genome/cau_truc/chr2_kiem_ke.json": "06cf1b1584b160d0fcd915f2ee6534946bbd1d5bab632551c6df9318d687400b",
+            "data/processed/qc_genome/cau_truc/chr3_kiem_ke.json": "b4e9683178513d8527eb25b4aafcec7bd786efd641e4f37d586d9b51098e95ae",
+            "data/processed/qc_genome/cau_truc/chr4_kiem_ke.json": "19c405834fed94f711ced91d873419ad8afbe82d2bfe50b30066964c87e5d57b",
+            "data/processed/qc_genome/cau_truc/chr5_kiem_ke.json": "1bba5b3fad814eed85ca8a84e27aaf99087a7fb3684c6151029fd4f969be0edf",
+            "data/processed/qc_genome/cau_truc/chr6_kiem_ke.json": "2ce9342635423d4e6b518c6ea4613ed49f366177be13b5b9bcddf8f57d0d6808",
+            "data/processed/qc_genome/cau_truc/chr7_kiem_ke.json": "514892943ad2c8cb1dab44db1245991f7b518a7cf42fe9f7708848a2b649c3d9",
+            "data/processed/qc_genome/cau_truc/chr8_kiem_ke.json": "509896aca790c8f339023805fcbc6dc2502dbdc7ef1528e37042a85528581751",
+            "data/processed/qc_genome/cau_truc/chr9_kiem_ke.json": "02c8dead3a5b3d17f4796300b5e7be1f86c9ea04030d97694e77dcd263b30851",
+            "data/processed/qc_genome/cau_truc/chr10_kiem_ke.json": "d17e6dfe2588809cfd4ee54bcf2f7f67060ae98c77e1867d59de9dd79893455d",
+            "data/processed/qc_genome/cau_truc/chr11_kiem_ke.json": "06915acf2c383e60e769469c2875c3ecaab68e1904b77cfbbd60c2ed46e46b02",
+            "data/processed/qc_genome/cau_truc/chr12_kiem_ke.json": "4f1f46c71010ce71fa45e8c872c50f3b0a3f6c5aeaa5ed7a79e0759cedecbd52",
+            "data/processed/qc_genome/cau_truc/chr13_kiem_ke.json": "c7c57de21d13b42c9af55193332b68e05746f7a04ce528f3ada7caad2d0bed94",
+            "data/processed/qc_genome/cau_truc/chr14_kiem_ke.json": "fe17237621aaae9d76f0fe83d47fb802e0d09e8fd2525c459bae7cb80b3c87f1",
+            "data/processed/qc_genome/cau_truc/chr15_kiem_ke.json": "2cfc5d9c6038527a46a01c6569c1a92d249dd58877c3a4d37b2fb133539cd09e",
+            "data/processed/qc_genome/cau_truc/chr16_kiem_ke.json": "0e23ca2add731ead623258f76e95380616c82b813afec19d238760b015dd32d3",
+            "data/processed/qc_genome/cau_truc/chr17_kiem_ke.json": "ec14b8b576265944efafca348e6bd5b7ea842d0188bcfa7c9fb6163f5df7f97e",
+            "data/processed/qc_genome/cau_truc/chr18_kiem_ke.json": "181e5ac35544b295d0f7a18bf880c5bc57ff74ec1a25a92d3e4327ad069179f5",
+            "data/processed/qc_genome/cau_truc/chr19_kiem_ke.json": "10842450cf688187bb9b0fe0b92d965e08d6cda67c4ad1d6d9851cf918533ad7",
+            "data/processed/qc_genome/cau_truc/chr20_kiem_ke.json": "bb5604dd5e122d481fdfd73ef67bf4e61d5da43b05bcdef4b4718fc3a65e6b25",
+            "data/processed/qc_genome/cau_truc/chr21_kiem_ke.json": "e29cc6eae9c971ade98d447e7b3d946fea8a020b12b347b1894c8727f7d85be4",
+            "data/processed/qc_genome/cau_truc/chr22_kiem_ke.json": "2f0e33afa57fe6f90d5de5f3e5e29f3ceeb61a4058d47cadbe401da6dc41cf5b"
+        }
+    },
+    "QC_genome": {
+        "Trang_thai": "DA_CO_DINH",
+        "GenomeBuild": "GRCh38",
+        "Pham_vi_NST": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+        ],
+        "Loai_bien_the": "Biallelic SNP ACGT",
+        "So_SNP_ban_dau": 61599150,
+        "So_SNP_sau_cau_truc": 60349444,
+        "Missingness": {
+            "So_ca_the": 2561,
+            "So_genotype": 154554926084,
+            "So_missing": 0,
+            "So_SNP_loai": 0
+        },
+        "MAC_toi_thieu": 5,
+        "MAF_toi_thieu": null,
+        "MAC_phan_tich_do_nhay": [
+            2,
+            3,
+            10
+        ],
+        "Loc_HWE_quan_the_gop": false,
+        "Giu_toan_bo_ca_the_training": true,
+        "Population_AF": "Su_dung_trong_AIM_scoring",
+        "Nhom_gia_dinh": "Danh_gia_do_on_dinh_AIM",
+        "LD": "Thuc_hien_sau_AIM_scoring",
+        "QC_rieng_theo_fold": true,
+        "Dung_giao_5_fold_de_loc": false,
+        "Su_dung_test_de_loc": false,
+        "Ap_dung_cho_panel_tham_chieu": false,
+        "So_SNP_cuoi_cung": "Xac_dinh_bang_thuc_nghiem",
+        "Fit_QC_toan_train_cuoi_cung": "Chua_thuc_hien",
+        "So_danh_sach_SNP": 110,
+        "So_SNP_giu_theo_fold": {
+            "1": 27746115,
+            "2": 27731910,
+            "3": 27732538,
+            "4": 27762268,
+            "5": 27742306
+        },
+        "So_SNP_theo_so_fold": {
+            "0": 30321643,
+            "1": 438380,
+            "2": 1290477,
+            "3": 1794122,
+            "4": 2210673,
+            "5": 24294149
+        },
+        "Jaccard_trung_binh": 0.9003233812987158,
+        "Jaccard_min": 0.8999522431915726,
+        "Jaccard_max": 0.9008397632995303,
+        "SHA256_missingness": {
+            "data/processed/qc_genome/missingness/toan_train/missingness_theo_nst.csv": "8f4b05ea3a69d773d505e3d4c075abe35f5ab2d5bc71052fe3c01afe868c243e",
+            "data/processed/qc_genome/missingness/toan_train/missingness_theo_ca_the.csv": "d640e9eee1ea75948e74a1284f07fe3c4dd00bb745e746eec790a9b2d46c2d87",
+            "data/processed/qc_genome/missingness/toan_train/chr1_train.smiss": "a36e80002c7a1fcf8f47724a4b8e972d5a68615070979efb9c93ce182253cb49",
+            "data/processed/qc_genome/missingness/toan_train/chr2_train.smiss": "903f7215af5c70eaf3ebf8e66e0fef37b3db1ef5643acef3713c289b58b63612",
+            "data/processed/qc_genome/missingness/toan_train/chr3_train.smiss": "8218602cbc8ac6aee8d655c8db9041d22c790ed84a03af7714eceb75e33d601a",
+            "data/processed/qc_genome/missingness/toan_train/chr4_train.smiss": "2ab863a70b1bcd3f6a66f54277f824407bdadd3f426a66d965cd8ef3a69eff4c",
+            "data/processed/qc_genome/missingness/toan_train/chr5_train.smiss": "88778cb6a7a5f04e626e44041a53d6ed66bf7a40920588d54273b03eea7db818",
+            "data/processed/qc_genome/missingness/toan_train/chr6_train.smiss": "b1892e81b3d0371b318402e101ae589b8bdb9f3e1a5983011f888b20015d737c",
+            "data/processed/qc_genome/missingness/toan_train/chr7_train.smiss": "a31d0d00a31b0208eb44ebfbb6939ba0a77117f6c59b8ee2a146ee0991c7b49f",
+            "data/processed/qc_genome/missingness/toan_train/chr8_train.smiss": "93396547c35211291e269cb7871dc65c2f92260e86c9fd7918c5a6f6f45d18df",
+            "data/processed/qc_genome/missingness/toan_train/chr9_train.smiss": "fb63f1574954e3d61b343ae5645f5cbcc87fd6188abdc1e96f40c0d3a5bdd61b",
+            "data/processed/qc_genome/missingness/toan_train/chr10_train.smiss": "8df34893b00aeae7d4f8c0bdd2954c5e4f50546f3d5d0b8be686f050434787d4",
+            "data/processed/qc_genome/missingness/toan_train/chr11_train.smiss": "d01d983d7d625a0e8d173b3052be74d01f6b46cda2d2b2c4f1b0e6e95c941a2c",
+            "data/processed/qc_genome/missingness/toan_train/chr12_train.smiss": "c507b39f9fe214c0c8dd712ecb7c15ce8cbef7d4806b57aa50a07e73b7e3cb48",
+            "data/processed/qc_genome/missingness/toan_train/chr13_train.smiss": "64203f470cc6227b846e58f4e6c9be04e6190e429f7d668baf90f6f6e24a0076",
+            "data/processed/qc_genome/missingness/toan_train/chr14_train.smiss": "a2fbb14be091866c2d36c94f8568760d8f23e8376f05c134d1eb875ea159ff11",
+            "data/processed/qc_genome/missingness/toan_train/chr15_train.smiss": "b4185e468e6a3e845bb0b46cb5fe4cf4f0926079b2451ff108848f1acfb6c326",
+            "data/processed/qc_genome/missingness/toan_train/chr16_train.smiss": "d0244023edfc402df4f8dd205fcebb313a1ea57433e2b2793248ca317f5fb517",
+            "data/processed/qc_genome/missingness/toan_train/chr17_train.smiss": "f12638f7ed74002eda672eb42a73c04ff271763fd135d63ab7e2aaa6161e521a",
+            "data/processed/qc_genome/missingness/toan_train/chr18_train.smiss": "dced2577ea74ca1a3534dd1a5a76f8a2e4055dd58de6f8fbb25d7bf714f462ae",
+            "data/processed/qc_genome/missingness/toan_train/chr19_train.smiss": "24e2291b707579d7e02c0acf44d8076834f374e9d9957f6e8d90bd8f5bfaabcd",
+            "data/processed/qc_genome/missingness/toan_train/chr20_train.smiss": "afb9894e8839756df4e0daccb1191931b6c1dab64cc58db82b70d512edd39390",
+            "data/processed/qc_genome/missingness/toan_train/chr21_train.smiss": "739e1332ccd6ef362ec7974d6f0f923448b43bcf7729d7afeec0b5e05b401f03",
+            "data/processed/qc_genome/missingness/toan_train/chr22_train.smiss": "9f7cc4db7d5e0a1db2a767827a205960e12fb47d2c154295b2f4ee8dda075a08"
+        },
+        "SHA256_bao_cao": {
+            "data/processed/qc_genome/maf_mac/tong_hop_maf_mac_fold1.json": "a3a7f7979e85b5a9c6d8f26d2c61e97eceaf236b5f0182f8957eded5b9ab3929",
+            "data/processed/qc_genome/maf_mac/tong_hop_maf_mac_fold2.json": "21d9102b854a44ee0b02d9214937b37e6e1566e7390efed4b5b4978b5f9b84af",
+            "data/processed/qc_genome/maf_mac/tong_hop_maf_mac_fold3.json": "6ad476b6b52b27e173ee9d87336eef1d16a582ba23056afe9141141f623b79ee",
+            "data/processed/qc_genome/maf_mac/tong_hop_maf_mac_fold4.json": "c75aca7a340de215bf8dfc436aa9033ab8e65ac40e23078e970377ef241c21d4",
+            "data/processed/qc_genome/maf_mac/tong_hop_maf_mac_fold5.json": "36abc419e67fbb78e23086bd2c50c3ea9ac32dccc24833994627e55394f336c6",
+            "data/processed/qc_genome/maf_mac/mac5_khao_sat/tong_hop_genome.json": "a722c51a915892da009eebfc7c0badf431d35bd376a717e56d190e8fbb89c3f6",
+            "data/processed/qc_genome/maf_mac/theo_population/chr22_fold1/tong_hop_maf_population.json": "7f51b327cac3ebe267ecaff8e7ed4851f643451615c83e016710d9cc8f94c8dd",
+            "data/processed/qc_genome/maf_mac/theo_gia_dinh/chr22_fold1/tong_hop_mac_gia_dinh.json": "db2950af1b81851200d5b2d19a5cd2b3b49a74d9e154dc2abab21016b73a4826",
+            "scripts/10_qc_genome/khoa_qc_genome.py": "5de3df3a50dcbaa4c0fe84a7c55b509866e76b1b3db7184c2711114bfe4ab694"
+        }
+    }
+}

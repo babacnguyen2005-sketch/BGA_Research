@@ -1,0 +1,24 @@
+{
+    "Phuong_phap": "StratifiedGroupKFold",
+    "Nhom": "FamilyGroupFinal",
+    "Nhan_stratification": "Population",
+    "Random_seed": 2,
+    "Fold": 2,
+    "So_fold_thu_nghiem": 5,
+    "So_phuong_an_da_thu": 100,
+    "Ty_le_test_muc_tieu": 0.2,
+    "So_ca_the_train": 2561,
+    "So_ca_the_test": 641,
+    "So_nhom_train": 1480,
+    "So_nhom_test": 369,
+    "Ty_le_test_thuc_te": 0.20018738288569643,
+    "Phien_ban_sklearn": "1.9.1",
+    "SHA256_metadata": "99c80d84e8885af3b189a161686f3b88e26df670a2b55010b36b6126bd91e1d2",
+    "SHA256_split_du_kien": "67371879b58ee6b4c055e2474f48ea1d7d3d7ccda669e55c399ca7859412fc2a",
+    "SHA256_xep_hang": "7751c424206e8b63c65b568ee953fa4a4827cab6c53dc9ce5176d0e7948a4863",
+    "SHA256_file_dau_ra": {
+        "chia_train_test.csv": "39bd83048ef33370ef52caced98aba97a2430083de4ab4067cfe75365c0118a4",
+        "train_samples.txt": "34312ab626566dbddb81468f1ae3ee6ce393e9a383baa412bafa684b8d7b59b4",
+        "test_samples.txt": "c5622a1eabf4b78cb361024ab32f3df8ba5fec21a50207cda11bd9144fdb4117"
+    }
+}

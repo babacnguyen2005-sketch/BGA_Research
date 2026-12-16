@@ -1,0 +1,18 @@
+{
+    "Nguong_loai_pct": 2.0,
+    "Mau_so": "Tong_SNP_record_PVAR",
+    "A": "Mot record PVAR va mot record VCF",
+    "B1": "Mot record PVAR, co record thua khong phai SNP",
+    "B2": "Mot record PVAR, record thua deu la SNP",
+    "C": "Nhieu record PVAR tai cung POS",
+    "Duplicate": {
+        "SNP": "Dung neu trung CHROM:POS:REF:ALT",
+        "SV": "Kiem tra ID, SVTYPE, END, SVLEN",
+        "Record_giong_het": "Dung neu trung toan bo record",
+        "Chua_phan_biet": "Dung de kiem tra"
+    },
+    "Duoi_nguong": "Co_the_loai_B1_B2_C",
+    "Tu_nguong_tro_len": "Xem_xet_truoc_khi_loc",
+    "Panel_tham_chieu": "Thong_ke_rieng_khong_sua_manifest",
+    "Pham_vi": "Cung_POS_GRCh38"
+}

@@ -1,0 +1,34 @@
+{
+    "Trang_thai": "DAT",
+    "SHA256_khop": true,
+    "So_ca_the": 3202,
+    "So_train": 2561,
+    "So_test": 641,
+    "So_nhom_train": 1480,
+    "So_nhom_test": 369,
+    "SampleID_trung": 0,
+    "Nhom_bi_chia": 0,
+    "Nguong_kinship": 0.0884,
+    "So_cap_king_da_kiem_tra": 1270,
+    "So_cap_bac_1": 1232,
+    "So_cap_bac_2": 38,
+    "So_cap_trong_train": 1019,
+    "So_cap_trong_test": 251,
+    "So_cap_king_khac_nhom": 0,
+    "So_cap_king_khac_tap": 0,
+    "Chi_tiet_king": [
+        {
+            "Bac_quan_he": "Bac_1",
+            "Train": 985,
+            "Test": 247,
+            "Khac_tap": 0
+        },
+        {
+            "Bac_quan_he": "Bac_2",
+            "Train": 34,
+            "Test": 4,
+            "Khac_tap": 0
+        }
+    ],
+    "SHA256_file_king": "4fd4f8a31da12792be68a218319421041db533a33e77f4dc6a4543ec5659cc6c"
+}

@@ -1,0 +1,29 @@
+{
+    "Phuong_phap": "StratifiedGroupKFold",
+    "So_fold": 5,
+    "Random_seed": 0,
+    "So_seed_da_thu": 20,
+    "So_ca_the": 2561,
+    "So_nhom_gia_dinh": 1480,
+    "Nhan_stratification": "Population",
+    "Group": "FamilyGroupFinal",
+    "Phien_ban_sklearn": "1.9.1",
+    "Nguong_ty_le_validation": [
+        0.18,
+        0.22
+    ],
+    "Nguong_ty_le_validation_population": [
+        0.15,
+        0.25
+    ],
+    "So_nhom_train_pop_toi_thieu": 3,
+    "So_cap_king_khac_fold": 0,
+    "SHA256_train_test": "39bd83048ef33370ef52caced98aba97a2430083de4ab4067cfe75365c0118a4",
+    "SHA256_king": "4fd4f8a31da12792be68a218319421041db533a33e77f4dc6a4543ec5659cc6c",
+    "SHA256_file_dau_ra": {
+        "cv_folds.csv": "33eb557ec430639b329c90f5405b4655e4c43b447f971c8410ac4d6927f2b4e7",
+        "bao_cao_cv_folds.csv": "81b30e6d41223e8f34dcb480246836b188f141e75bca1c1b3cbe3c60ef533f02",
+        "phan_bo_cv_population.csv": "007499fdc45ad83bfb7ec4a1a6d8f0e03327759f732f79ab3f0cda8c7fba2867",
+        "thu_nghiem_cv_seeds.csv": "778720dc13fd866c012ab14be0b519af909b91b8f8db0426a4a7d8029acb7d1e"
+    }
+}

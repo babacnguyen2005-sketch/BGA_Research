@@ -1,0 +1,58 @@
+{
+    "So_NST": 22,
+    "Tong_record_VCF": 70692015,
+    "Tong_locus_VCF": 66989071,
+    "Loai_record_VCF": {
+        "INDEL": 8995003,
+        "SNP": 61599150,
+        "OTHER": 97862
+    },
+    "Tong_SNP_PVAR": 61599150,
+    "Tong_locus_PVAR": 60970624,
+    "So_SNP_theo_nhan": {
+        "A": 59884984,
+        "B1": 464460,
+        "B2": 0,
+        "C": 1249706
+    },
+    "So_locus_theo_nhan": {
+        "A": 59884984,
+        "B1": 464460,
+        "B2": 0,
+        "C": 621180
+    },
+    "Duplicate": {
+        "Duplicate_SNP": 0,
+        "Duplicate_record_VCF": 0,
+        "Trung_khoa_chua_phan_biet": 0,
+        "Duplicate_PVAR": 0,
+        "Trung_khoa_SV": 140
+    },
+    "SNP_de_xuat_loai": 1714166,
+    "Ty_le_SNP_loai_pct": 2.7827754116737,
+    "Ty_le_locus_loai_pct": 1.7805951928587773,
+    "Nguong_loai_pct": 2.0,
+    "Quyet_dinh": "Can_xem_xet",
+    "Panel": {
+        "Gabara5": {
+            "A": 5,
+            "B1": 0,
+            "B2": 0,
+            "C": 0
+        },
+        "Kidd55": {
+            "A": 55,
+            "B1": 0,
+            "B2": 0,
+            "C": 0
+        },
+        "Seldin128": {
+            "A": 126,
+            "B1": 0,
+            "B2": 0,
+            "C": 2
+        }
+    },
+    "SHA256_quy_tac": "b7e60ea99c533bc4e87fc9d2e8de60fa53141f6ed2946c9418a15bae3fc77896",
+    "SHA256_manifest": "f009df1446b75e52c7e68f3813faea5ba29f64019f5b14976597ea8f7600a171"
+}
