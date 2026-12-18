@@ -1,6 +1,0 @@
-﻿Panel,STT,rsid,Gene_nguon,GenomeBuild,CHROM,POS,REF,ALT,VCF_ID,Kidd_allele1,Kidd_allele2,Ensembl_alleles,Palindromic,Huong_allele_Kidd,Allele_ma_hoa,Phuong_phap_ma_hoa,Trang_thai_mapping,STT_Kidd55,Nguon_danh_sach,Nguon_mapping,Quy_tac_missing
-Gabara5,1,rs2814778,DARC,GRCh38,chr1,159204893,T,C,1:159204893:T:C,T,C,T/C,False,Phu_hop_mach_thuan,C,ALT_dosage,DAT,26,forensic-ancestry-benchmark,manifest_kidd55_chinh_thuc.csv,GT_khong_day_du
-Gabara5,2,rs3827760,EDAR,GRCh38,chr2,108897145,A,G,2:108897145:A:G,G,A,A/C/G,False,Phu_hop_mach_thuan,G,ALT_dosage,DAT,32,forensic-ancestry-benchmark,manifest_kidd55_chinh_thuc.csv,GT_khong_day_du
-Gabara5,3,rs1426654,SLC24A5,GRCh38,chr15,48134287,A,G,15:48134287:A:G,A,G,A/G/T,False,Phu_hop_mach_thuan,G,ALT_dosage,DAT,8,forensic-ancestry-benchmark,manifest_kidd55_chinh_thuc.csv,GT_khong_day_du
-Gabara5,4,rs16891982,SLC45A2,GRCh38,chr5,33951588,C,G,5:33951588:C:G,C,G,C/A/G,True,Chua_xac_dinh,G,ALT_dosage,DAT,11,forensic-ancestry-benchmark,manifest_kidd55_chinh_thuc.csv,GT_khong_day_du
-Gabara5,5,rs12913832,HERC2,GRCh38,chr15,28120472,A,G,15:28120472:A:G,A,G,A/C/G,False,Phu_hop_mach_thuan,G,ALT_dosage,DAT,7,forensic-ancestry-benchmark,manifest_kidd55_chinh_thuc.csv,GT_khong_day_du

@@ -1,0 +1,22 @@
+{
+  "GenomeBuild": "GRCh38",
+  "So_NST": 22,
+  "So_SNP_ban_dau": 61599150,
+  "So_SNP_sau_cau_truc": 60349444,
+  "MAC_toi_thieu": 5,
+  "MAF_toi_thieu": null,
+  "So_missing": 0,
+  "So_SNP_MAC5_theo_fold": {
+    "1": 27746115,
+    "2": 27731910,
+    "3": 27732538,
+    "4": 27762268,
+    "5": 27742306
+  },
+  "SHA256_thiet_ke": 14,
+  "SHA256_danh_sach_CV": 10,
+  "SHA256_QC_cau_truc": 6,
+  "SHA256_bao_cao_NST": 22,
+  "SHA256_missingness": 24,
+  "SHA256_bao_cao_QC": 9
+}

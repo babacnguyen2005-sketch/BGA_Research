@@ -1,0 +1,31 @@
+{
+  "Scripts": {
+    "scripts/nghien_cuu_cuoi/xu_ly_ket_qua.py": {
+      "original": "afd23b5099b8baf70ccf031636e0cea6492da75599582f6b39fffab9c5ee220a",
+      "current": "eb58da42c855b8d06d25ab1ce165e81a14bea4225f9faf5dc07012cda1ec1d58",
+      "archive": "data/archive/phien_ban_ma_nguon/scripts/nghien_cuu_cuoi/xu_ly_ket_qua.py"
+    },
+    "scripts/nghien_cuu_cuoi/toi_uu_panel.py": {
+      "original": "a03747f621145dfe2c29d46c03ee71f4d45faf94cd8001e2c350703c8a920f40",
+      "current": "acb73ba47e0d0cfac878369e52e44072d4112f33fd2e9986c3aec35cbac4eabf",
+      "archive": "data/archive/phien_ban_ma_nguon/scripts/nghien_cuu_cuoi/toi_uu_panel.py"
+    },
+    "scripts/nghien_cuu_cuoi/giai_thich_mo_hinh.py": {
+      "original": "e8219bbdbec3028e548837b2f992ded06221ff6f8c8facc34a18803242b581cc",
+      "current": "aabce2a5562982e23face630d68d680dce002e50929da66c58d86c5f4a1e2d90",
+      "archive": "data/archive/phien_ban_ma_nguon/scripts/nghien_cuu_cuoi/giai_thich_mo_hinh.py"
+    },
+    "scripts/nghien_cuu_cuoi/tong_hop_nghien_cuu.py": {
+      "original": "0818b3e3fa90958e3add8cc89a2f72f3d009943f3d485690784b0b49a27176ea",
+      "current": "e147c6121654378b9ac41e54a61e777fe7fe02ac023fd8fd2069ed9a7584ae5c",
+      "archive": "data/archive/phien_ban_ma_nguon/scripts/nghien_cuu_cuoi/tong_hop_nghien_cuu.py"
+    },
+    "scripts/13_toi_uu_panel/thiet_ke_toi_uu.py": {
+      "original": "bbc60b4867ad581f252d3d5c1140123b47f7e408c33cc078b86bc9d5c084b338",
+      "current": "e3bd8f7c2628e0c8ea0e2cce12b77415ec509af117fe049a326a5b6582a7e4f7",
+      "archive": "data/archive/phien_ban_ma_nguon/scripts/13_toi_uu_panel/thiet_ke_toi_uu.py"
+    }
+  },
+  "Locked_sources_preserved": true,
+  "Historical_reconciliation": "data/processed/phase9/03_top_aim_ld/doi_chieu_nguon.json"
+}

@@ -1,0 +1,33 @@
+{
+  "Trang_thai": "DA_KIEM_CHUNG",
+  "SHA256": {
+    "background_26.csv": "9ab537e93daef686c6b030d6bc3676923b07614c1f4f09a9c980fd265f64e071",
+    "background_5.csv": "732a7a182fa4db17e9966211bbd653a5ff72fdd3383d6c4a5e80a5e89516a7f6",
+    "background_AFR.csv": "1627a78d2ffac16d1c9106ff2125239bf07b033d6b8bb57cc10679bd500527e7",
+    "background_AMR.csv": "7497ed610558463091124852920bbadef7508bc636dd1634def8fb77764d2a22",
+    "background_EAS.csv": "e9f9fbe19fa274ad801624b1274028ba4bef3ed03f4662ee30bd621cff65d36c",
+    "background_EUR.csv": "7238f63a0df8ab006718f055c6f518ea22e5c05e9643c8e99d12f922bf7d2ebb",
+    "background_SAS.csv": "171786496296d3b5c4fac778246ad532ac6870b95c100eb0956c585cd4373b8c",
+    "doi_chieu_aim_fs.csv": "fe037737a324317b9dbaa4624488a11d38c39174d771dfa2d3db70acb1e51286",
+    "giai_thich_ca_the_26.csv": "639d5d55e79326c0e0deb4ae6b3fdf99b6023596f6b9e5eeca880409cbfa6de4",
+    "giai_thich_ca_the_5.csv": "14b4168b432dda982c55a803e965a97fe7df3c23ff75f0d3c15a4d35e2d8bcc3",
+    "giai_thich_ca_the_AFR.csv": "8dcb9f680a26e6e75a06f82764bf4fe9a13f833b520ad0341256764336add070",
+    "giai_thich_ca_the_AMR.csv": "a32d3cfd3fff962063173c27acba1ef2eeb0f03b081e83fb29956771a98e576c",
+    "giai_thich_ca_the_EAS.csv": "7f18a66810613ac17834945bdf0585ea0dc1e6b247f4ba826ed3373240d24344",
+    "giai_thich_ca_the_EUR.csv": "f18f3685feddafdd5134a10bf7b82dc9093086ca009784c76f0cc9e793b1f5eb",
+    "giai_thich_ca_the_SAS.csv": "a3de178dadaf42ddf26b1c21661af98c6ef19091d2a644006cefb683858b079f",
+    "shap_26.npz": "1ea213e203810e67198d9a597527e42efa0765e512f14c5f749392ab5c514d62",
+    "shap_5.npz": "8ce88dd4dc0d946e5145656f641cc3a5d2cdbe352803f33cd432cd7aec80167e",
+    "shap_AFR.npz": "0d7149acc4f2f2f012df3823e9f0771a61fce5f13e58d1e5efb9a54feded7961",
+    "shap_AMR.npz": "724ef2b2e79021850afa54c75231738cf944938168c7194a703a04025d37d755",
+    "shap_EAS.npz": "b7a728327df0e60a6b96511156b17d6d94d2b74c7becd25a51993c1d75036642",
+    "shap_EUR.npz": "70c7f3dfcfff026b3807313f8577f48ea585f0163a83d6c3a3c5d3e70c890dac",
+    "shap_SAS.npz": "74283dddb9e680d348b61e6c7b7b0e6f7c7c0695926d8c432aa9f58f12fb606b",
+    "shap_theo_lop.csv": "93cf59b797a2092ddb637a19f4f2650e504ac05e52bfe9165a44e48782c988ef",
+    "snp_quan_trong.csv": "7a09ee6e476c8a8d11121421fc0bc2a789b45ac019694ebca7a98cfe9795174c"
+  },
+  "Su_dung_Test": false,
+  "Explainer": "Exact interventional SHAP for additive log joint scores",
+  "Background": "Full Train empirical genotype marginal by cap",
+  "Nguon": "661133a46c850bad7d5b27c222cbe93033b0cfe510e3c3a6f36a2563b557ad25"
+}

@@ -1,0 +1,19 @@
+{
+  "ConfigID": "P05",
+  "Alpha": 0.3,
+  "Prior": 1,
+  "Macro_F1": 0.7616211078133127,
+  "Min_cap": 0.6337590776137592,
+  "SD": 0.03461358037431637,
+  "Time": 0.1433064142859491,
+  "Jaccard": 0.18714304448953026,
+  "AIM": "GST",
+  "Top_pct": 0.5,
+  "Cua_so_kb": 500,
+  "Nguong_r2": 0.5,
+  "Chien_luoc": "Top_rieng",
+  "FS": "ANOVA_XGB_gain",
+  "K": 1000,
+  "Macro_F1_overall": 0.754325341089814,
+  "Pareto": true
+}

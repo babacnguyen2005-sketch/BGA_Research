@@ -1,0 +1,130 @@
+{
+  "Checkpoint_goc_SHA256": "2be4e6f4e42d8b84be97ab9efc27a17babc7383e48f873b65f750ee3879e6f1f",
+  "Ghi_chu": "Checkpoint gốc giữ nguyên. Các tệp thô 9.3 lịch sử không đầy đủ.",
+  "Nguon_lich_su": {
+    "data/processed/phase9/00_thiet_ke/protocol.json": {
+      "expected": "d25d61b776b1f3c0acd1834162e45052bb9ed1a245241bcefdec208c5be6a401",
+      "current": "d25d61b776b1f3c0acd1834162e45052bb9ed1a245241bcefdec208c5be6a401"
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/checkpoint.json": {
+      "expected": "9d898017bba6feb4a429d70a64892a9b669a74c556da064a42ceaf82ad910108",
+      "current": "2795320c5e0dbcbbdf560422a035de28e401e5bfda39c7f13895e8ff297f0287"
+    },
+    "data/processed/aim_selection/ld_genome/tong_hop/cau_hinh_panel_theo_fold.csv": {
+      "expected": "7b32cd17bcbdde48f3697a5a1344c77f246facc25207b299944cc2e3ef59d7ca",
+      "current": "7b32cd17bcbdde48f3697a5a1344c77f246facc25207b299944cc2e3ef59d7ca"
+    },
+    "data/processed/aim_selection/ld_genome/tong_hop/jaccard_giua_fold.csv": {
+      "expected": "0ce51bec8345606f959a76d47afab6b3a265210a358a1593e4e2016bfaf4dae7",
+      "current": "0ce51bec8345606f959a76d47afab6b3a265210a358a1593e4e2016bfaf4dae7"
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/metrics_goc.csv": {
+      "expected": "3385f86e036832b099e605f58a5debc25002b727fffec357060f9558327333dc",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/bo_ba_ghep_cap.csv": {
+      "expected": "0de46497697db8ef037802273934020ee90b4deeab7f56b7e5676d2dd55e8d79",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/tong_hop_7_cap.csv": {
+      "expected": "5d0cc75f56726321fcd9a314df1879d75708c1392119fdbedcf91a7195bf84f1",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_4_model.csv": {
+      "expected": "5282f438fcc7900b3fd8946a464e2e94ad645a8a7fa11ccdda2267b1cdc45455",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_cap.csv": {
+      "expected": "1314367643a7958a198c87adfd1c6e8d6e3edfd539eace5b56565696a82328de",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_fold.csv": {
+      "expected": "cd002b6ec2b48763d0a28f76262ad96d09608325036f9acb3187ca7291bacdad",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_thiet_ke.csv": {
+      "expected": "2cf4fddae237257d88626d5a5e21873b8b893b59c8ca866d78a733600618a274",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_so_sanh_cap.csv": {
+      "expected": "2364ef837865eccb63d63e3b26167d8c19bcd5de5f2067f2e7d21331bc651da6",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_so_sanh_tung_cap.csv": {
+      "expected": "ea62d0c4b1845c5b7ac8d9b9322541d8b3601bbd2368e02198887608d8f0b4f0",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_bo_ba_duy_nhat.csv": {
+      "expected": "d7e82e84deac73af965a8cb47c3e3ee1b68189222bf386de21a57670b9464470",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_chi_gain_duong.csv": {
+      "expected": "547a54edc3518a476eead14062ae7880415d7f466349a4f19bd8660b29949d58",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_top.csv": {
+      "expected": "f78b552bf42ba0e435ea00901a30f34877eb8bc2df306ebc1c430ef31437b758",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_LD.csv": {
+      "expected": "23badd2464861da8591550ec2cf4577ee220b298128fb6be6d73e6aea21d1635",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_theo_chien_luoc.csv": {
+      "expected": "6c772ff911fbb3e9c53372eebe8080171aed7fd3529c4713c8a926187fc88235",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/nb_toan_bo.csv": {
+      "expected": "3563ceec88df17c86087ba6b646bead7876241b03e4a6815cbac295785edbdf5",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/nb_tung_FS_K.csv": {
+      "expected": "80fb5750d228124905fe3a81bafd4f4a33089778842c9027801ce33241e231dd",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/nb_tung_FS.csv": {
+      "expected": "4665c36c4a6b069fdf139b6a6bd5df5f1dc1819beea28bf9997a781e332e0ebc",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/nb_tung_K.csv": {
+      "expected": "487fcd40054ff046219ed19bf7888c4012cf729e5144e382a4536e588eafa1cb",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/nb_ghep_cap.csv": {
+      "expected": "92ad5b246ada8fd0d2083b628b68c33a94efc5027933c0d2eef15118f862f7c7",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/importance_theo_aim.csv": {
+      "expected": "4ffd6755a3632f031e5ecab19f83d47e958e2bdef30a9a12edd77d10eaaa5278",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/moc_thong_ke_trung.csv": {
+      "expected": "97ec49239366966ff214dec39624ae477a55b3f6f2c65a74f4d8d365950abfe2",
+      "current": null
+    },
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/kiem_tra_35_fold_cap.csv": {
+      "expected": "fad68c8eb736497f5662649cdf3e782add9058c24004800fa119df1ed49fbd58",
+      "current": null
+    }
+  },
+  "CSV_hien_tai": {
+    "chenh_lech_ghep_cap.csv": "25ba6e96503181f9cfe0f70fbdfe6de14042b32ea1ad3e8e62695366c879310b",
+    "chenh_lech_theo_aim.csv": "ba94d80194dd26d76186153bee6f99c96c655ac8f3137a42fb74e0a3c62e7f20",
+    "chenh_lech_theo_aim_va_cap_nb_500.csv": "ed32c2be0b281b7d7f6a5fce3faa3c320b5642b56cc60844807384d8848530b2",
+    "jaccard_ung_vien_theo_cap.csv": "fa65f25d5b8b96741b1783e7165c58eb52db3c9655ef262f78dcacbbc6667677",
+    "kich_thuoc_va_jaccard_ung_vien.csv": "6c2adb1bb5e5631799af10249aff33568d6eefc924ce1aafd4ecc7bca60d2063",
+    "luoi_top_ld_7_cap.csv": "6c44f390a8abf3aa4d1057d4548ec6f01baed805c9733b8f58bbe28c9805f2c1",
+    "macro_f1_theo_cap.csv": "46bae6a045fddab6c1da101bcc1c930a4940691cd4b0c8062765ba21f0bb33e0",
+    "moc_nb_500.csv": "dd1a9e34455db9b38a0c9e65ffbaf8bf7df2cb17114de522e4ce9f12f2a1a0f0",
+    "ung_vien_theo_bien_giam_f1.csv": "7148a306cfb96c59ce6f0d9e48808b99c5f30f535c4075b4ffc89b33cd21eb41"
+  },
+  "So_cap_cau_hinh_doi_chieu": 147,
+  "Sai_so_F1_lon_nhat": 6.106226635438361e-16,
+  "Script_lich_su": [
+    {
+      "path": "scripts/13_toi_uu_panel/tao_panel_aim_93.py",
+      "expected": "0626760917a2486de4f55741ec606bf7466255771a26513ab4b0dad650357729",
+      "found": "e8d4fda1fd0f346e546a1c3b61e5ac91919c71897c52a8bf92c2e977b8c44a54"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "Phan": 9,
+  "Buoc": "9.1",
+  "Ten": "Toi uu hoa panel AIM-SNP moi",
+  "Trang_thai": "DA_THIET_KE_CHO_XAC_NHAN",
+  "Muc_tieu": {
+    "Chinh": "Lua chon mot huong xay dung panel va model thong nhat cho 7 cap.",
+    "Cac_cap": [
+      "5",
+      "26",
+      "AFR",
+      "AMR",
+      "EAS",
+      "EUR",
+      "SAS"
+    ],
+    "Trong_so_moi_cap": 0.14285714285714285,
+    "Cong_thuc": "F_overall = mean_7_cap(mean_5_fold(Macro_F1))",
+    "Cho_phep_k_khac_nhau_theo_cap": true,
+    "Cho_phep_SNP_khac_nhau_theo_cap": true
+  },
+  "Du_lieu": {
+    "So_ca_the": 3202,
+    "So_ca_the_Train": 2561,
+    "So_ca_the_Test": 641,
+    "So_nhom_Train": 1480,
+    "So_nhom_Test": 369,
+    "So_mau_giao": 0,
+    "So_nhom_giao": 0,
+    "So_fold": 5,
+    "So_cap": 7,
+    "Seed_Train_Test": 2,
+    "Fold_Test_da_chon": 2,
+    "Seed_CV": 0,
+    "Phuong_phap": "StratifiedGroupKFold",
+    "Nhan_phan_tang": "Population",
+    "Nhom": "FamilyGroupFinal",
+    "Test_su_dung": "Phan 12",
+    "Danh_gia_local": "Conditional classification theo Superpopulation thuc te"
+  },
+  "QC": {
+    "GenomeBuild": "GRCh38",
+    "So_NST": 22,
+    "So_SNP_ban_dau": 61599150,
+    "So_SNP_sau_cau_truc": 60349444,
+    "MAC_toi_thieu": 5,
+    "MAF_toi_thieu": null,
+    "So_missing": 0,
+    "So_SNP_MAC5_theo_fold": {
+      "1": 27746115,
+      "2": 27731910,
+      "3": 27732538,
+      "4": 27762268,
+      "5": 27742306
+    },
+    "SHA256_thiet_ke": 14,
+    "SHA256_danh_sach_CV": 10,
+    "SHA256_QC_cau_truc": 6,
+    "SHA256_bao_cao_NST": 22,
+    "SHA256_missingness": 24,
+    "SHA256_bao_cao_QC": 9
+  },
+  "Khong_gian_khao_sat": {
+    "Model": [
+      "KNN",
+      "NB",
+      "DT",
+      "XGB"
+    ],
+    "AIM": [
+      "GST",
+      "In",
+      "MI"
+    ],
+    "Top_pct": [
+      0.1,
+      0.5,
+      1.0
+    ],
+    "Chien_luoc": [
+      "Union",
+      "Top_rieng"
+    ],
+    "LD": [
+      {
+        "Window_kb": 100,
+        "r2": 0.8
+      },
+      {
+        "Window_kb": 500,
+        "r2": 0.5
+      },
+      {
+        "Window_kb": 500,
+        "r2": 0.2
+      }
+    ],
+    "MAC": 5,
+    "MAF": null,
+    "So_cau_hinh_panel_Phan7": 1890,
+    "Gioi_han_boi_baseline": false,
+    "Tai_su_dung_genotype_baseline": true,
+    "Trich_xuat_genotype_bo_sung": "Thuc hien khi can tu genome_train",
+    "Feature_selection_de_xuat": [
+      "AIM_GST",
+      "AIM_In",
+      "AIM_MI",
+      "AIM_RankAvg",
+      "AIM_NormMean",
+      "ANOVA_F",
+      "Chi2",
+      "MAC",
+      "Random",
+      "DT_gini",
+      "ANOVA_XGB_gain"
+    ],
+    "Doi_chung": [
+      "MAC",
+      "Random"
+    ],
+    "Random_seeds_de_xuat": [
+      42,
+      123,
+      2026
+    ],
+    "Kich_thuoc_panel": null,
+    "Hyperparameter_grid": null,
+    "Kiem_tra_tuong_tac": true,
+    "So_luong_cau_hinh_thuc_nghiem": null
+  },
+  "Metric": {
+    "Chinh": "Macro_F1_overall",
+    "Phu": [
+      "Macro_F1_tung_cap",
+      "Macro_F1_std",
+      "Accuracy",
+      "Balanced_Accuracy",
+      "Macro_Precision",
+      "Macro_Recall",
+      "So_SNP",
+      "Thoi_gian_train",
+      "Thoi_gian_predict",
+      "Jaccard"
+    ]
+  },
+  "Pareto": {
+    "Toi_da_hoa": [
+      "Macro_F1",
+      "Jaccard"
+    ],
+    "Toi_thieu_hoa": [
+      "So_SNP",
+      "Thoi_gian"
+    ],
+    "Nguong_k_bat_buoc": null,
+    "Nguong_Jaccard_bat_buoc": null,
+    "Nguong_thoi_gian_bat_buoc": null,
+    "Do_nhay_suy_giam_F1_de_xuat": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "Quy_tac_chon_cuoi": "Xac dinh truoc khi phan tich Pareto; kiem tra ca 7 cap."
+  },
+  "Kiem_soat_leakage": {
+    "Su_dung_Test_Phan9": false,
+    "CV": "Development CV",
+    "CV_sau_toi_uu_doc_lap": false,
+    "Fit_QC_theo_mau": "Training fold",
+    "Fit_AIM": "Training fold",
+    "Fit_LD": "Training fold",
+    "Fit_Feature_Selection": "Training fold",
+    "Fit_preprocessing": "Training fold",
+    "Nested_CV": "Chi goi la Nested CV toan pipeline neu tinh lai cac buoc phu thuoc mau trong Inner Training.",
+    "Pilot_Phan7": "Cac lua chon thiet ke da tham khao ket qua pilot tren Train.",
+    "Core_panel": "Chi danh gia do on dinh; khong dung giao 5 fold de danh gia lai tren chinh 5 fold."
+  },
+  "Ke_hoach": {
+    "9.1": "Thiet ke va kiem chung baseline",
+    "9.2": "Khao sat Feature Selection",
+    "9.3": "Toi uu phuong phap AIM",
+    "9.4": "Toi uu Top AIM va LD",
+    "9.5": "Toi uu kich thuoc panel",
+    "9.6": "Toi uu hyperparameter va tuong tac",
+    "9.7": "Danh gia do on dinh",
+    "9.8": "Phan tich Pareto",
+    "9.9": "Lua chon huong toi uu thong nhat",
+    "9.10": "Kiem chung va khoa ket qua"
+  },
+  "SHA256_file_khoa": {
+    "QC": {
+      "Duong_dan": "data/processed/splits/khoa_thiet_ke_thuc_nghiem.json",
+      "SHA256": "cd9e90428714d5c5bd05b2d43532e977b93fb65bc5a0fa727747ccba60858546",
+      "Trang_thai": "OK"
+    },
+    "AIM": {
+      "Duong_dan": "data/processed/aim_selection/khoa_aim_selection.json",
+      "SHA256": "332bc3c67d365be826a621e59897c93267abdde52eda803f3c803de12ee8471f",
+      "Trang_thai": "OK"
+    },
+    "ML": {
+      "Duong_dan": "data/processed/ml_benchmark/khoa_ml_benchmark.json",
+      "SHA256": "fcb90cc45726aaf4c74df9dd229f7ff9e5ed68737563c13e4a0f3bbe2ce538a9",
+      "Trang_thai": "OK"
+    }
+  },
+  "SHA256_baseline_ML": "556b059008a0714dce62d7f3b900efd147c15b7bbb1df1f0357f51624ab2a5d3",
+  "Bang_khong_gian_ung_vien": {
+    "MAC": {
+      "So_dong": 35,
+      "Duong_dan": "data/processed/aim_selection/ld_genome/tong_hop/mac_theo_fold.csv",
+      "SHA256": "c6235a067c626e73194afcd58fcdadf9265b7cbbc7bd5b1c3980d06e5c463347",
+      "Trang_thai_SHA256": "OK"
+    },
+    "LD": {
+      "So_dong": 945,
+      "Duong_dan": "data/processed/aim_selection/ld_genome/tong_hop/ld_theo_fold.csv",
+      "SHA256": "2401d367a448626d97bd5d6bd27db1674fcae975327418f1a1b8f13226f47a28",
+      "Trang_thai_SHA256": "OK"
+    },
+    "Panel": {
+      "So_dong": 1890,
+      "Duong_dan": "data/processed/aim_selection/ld_genome/tong_hop/cau_hinh_panel_theo_fold.csv",
+      "SHA256": "7b32cd17bcbdde48f3697a5a1344c77f246facc25207b299944cc2e3ef59d7ca",
+      "Trang_thai_SHA256": "OK"
+    },
+    "Jaccard": {
+      "So_dong": 3780,
+      "Duong_dan": "data/processed/aim_selection/ld_genome/tong_hop/jaccard_giua_fold.csv",
+      "SHA256": "0ce51bec8345606f959a76d47afab6b3a265210a358a1593e4e2016bfaf4dae7",
+      "Trang_thai_SHA256": "OK"
+    }
+  }
+}

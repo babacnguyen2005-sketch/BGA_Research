@@ -1,0 +1,38 @@
+{
+  "Trang_thai": "DA_THUC_HIEN_THEO_PHAM_VI_HIEN_TAI",
+  "Protocol_goc_SHA256": "d25d61b776b1f3c0acd1834162e45052bb9ed1a245241bcefdec208c5be6a401",
+  "Thiet_ke": "5 fold; 7 cấp; Development CV",
+  "Cau_hinh_cuoi": {
+    "ConfigID": "P05",
+    "Alpha": 0.3,
+    "Prior": 1,
+    "Macro_F1": 0.7616211078133127,
+    "Min_cap": 0.6337590776137592,
+    "SD": 0.03461358037431637,
+    "Time": 0.1433064142859491,
+    "Jaccard": 0.18714304448953026,
+    "AIM": "GST",
+    "Top_pct": 0.5,
+    "Cua_so_kb": 500,
+    "Nguong_r2": 0.5,
+    "Chien_luoc": "Top_rieng",
+    "FS": "ANOVA_XGB_gain",
+    "K": 1000,
+    "Macro_F1_overall": 0.754325341089814,
+    "Pareto": true
+  },
+  "Quy_trinh": [
+    "FS",
+    "AIM",
+    "Top và LD",
+    "K",
+    "alpha/prior",
+    "ổn định",
+    "Pareto",
+    "chọn cấu hình",
+    "phân cấp",
+    "SHAP",
+    "đánh giá cuối"
+  ],
+  "Gioi_han": "Test 641 mẫu đã dùng trước đây; full nested CV chưa có; hồ sơ nguồn lịch sử 9.3 không đầy đủ."
+}

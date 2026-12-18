@@ -1,0 +1,11 @@
+{
+  "Trang_thai": "DA_KIEM_CHUNG",
+  "SHA256": {
+    "bao_cao_tong_hop.md": "732a227bd79c8f16481df23cb664d3f4a57ed7a0ac237f20f5a744b143f6a1a0",
+    "confusion_flat_va_hierarchical.png": "32c7e009e4471ec787b4b233b1ed8e699c00b9a9f48559a1d3a92d5a2b3c1073",
+    "khoa_nghien_cuu.json": "c6a78dca02c2169db2197c2809a1e7110d328304fcd662ee79d33f9e8a6a40a5",
+    "kich_thuoc_panel.png": "f7c0834bc36e900aabbf9f60dcd1e5a8707da06147e556ee310d7a4064dc93dd",
+    "loi_phan_cap.png": "97be5b298d489dba3e0fd1506d1bf9197c2dff64382dbaaa778fe31d62a14e0e",
+    "so_sanh_test.png": "c5d65f0a49f758b42e37f75f7fc90be9a732781040ffae913f4358908744ac26"
+  }
+}

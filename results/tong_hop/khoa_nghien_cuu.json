@@ -1,0 +1,27 @@
+{
+  "Trang_thai": "DA_KHOA_KET_QUA",
+  "Nguon": {
+    "data/processed/splits/khoa_thiet_ke_thuc_nghiem.json": "cd9e90428714d5c5bd05b2d43532e977b93fb65bc5a0fa727747ccba60858546",
+    "data/processed/aim_selection/khoa_aim_selection.json": "332bc3c67d365be826a621e59897c93267abdde52eda803f3c803de12ee8471f",
+    "data/processed/ml_benchmark/khoa_ml_benchmark.json": "fcb90cc45726aaf4c74df9dd229f7ff9e5ed68737563c13e4a0f3bbe2ce538a9",
+    "data/processed/phase9/00_thiet_ke/protocol.json": "d25d61b776b1f3c0acd1834162e45052bb9ed1a245241bcefdec208c5be6a401",
+    "data/processed/phase9/01_feature_selection/kiem_tra_feature_importance/checkpoint.json": "f9cd94260bf136b0132282df68f00f8733e5fca83d10e2efb9f2a0a52650f4c6",
+    "data/processed/phase9/02_so_sanh_aim/tong_hop/checkpoint.json": "2795320c5e0dbcbbdf560422a035de28e401e5bfda39c7f13895e8ff297f0287",
+    "data/processed/phase9/03_top_aim_ld/checkpoint.json": "2be4e6f4e42d8b84be97ab9efc27a17babc7383e48f873b65f750ee3879e6f1f"
+  },
+  "Checkpoint": {
+    "toi_uu": "12d790a7810f95cb07158810a5cd5819c44f9612920732d317f816d4db4d602a",
+    "phan_cap": "661133a46c850bad7d5b27c222cbe93033b0cfe510e3c3a6f36a2563b557ad25",
+    "giai_thich": "e290ba3d84d5cc49aea58f6d0d5ae0553039c0733ddeef8a0e3a203163fed40e",
+    "danh_gia": "7b6b18df0abba4cc1f3cc2140423ddd5d71ad73bc3ba4e1d9760e20ba7c6c234"
+  },
+  "Scripts": {
+    "xu_ly_ket_qua.py": "afd23b5099b8baf70ccf031636e0cea6492da75599582f6b39fffab9c5ee220a",
+    "toi_uu_panel.py": "a03747f621145dfe2c29d46c03ee71f4d45faf94cd8001e2c350703c8a920f40",
+    "phan_loai_phan_cap.py": "38fa3600d5f2cc3020b26a492b9dd4eaef3186fbf713e5cc32c3babbbcb189a6",
+    "giai_thich_mo_hinh.py": "e8219bbdbec3028e548837b2f992ded06221ff6f8c8facc34a18803242b581cc",
+    "danh_gia_cuoi_cung.py": "ff40a2db7ce43ab749f830a99264a40ab47bbd6ea8f038ee207629d961a789ae",
+    "tong_hop_nghien_cuu.py": "0818b3e3fa90958e3add8cc89a2f72f3d009943f3d485690784b0b49a27176ea"
+  },
+  "Test_exposure": "641 samples evaluated previously under old two-cap design"
+}
