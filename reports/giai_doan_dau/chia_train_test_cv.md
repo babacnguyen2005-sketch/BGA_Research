@@ -31,6 +31,6 @@ Không có nhóm gia đình trùng giữa Train và validation, cũng không có
 ## Bảng và mã đối chiếu
 
 - [Train/Test](../../results/04_Train_Test_CV/tong_hop_train_test.csv)
-- [CV](../../results/04_Train_Test_CV/bao_cao_cv_folds.csv)
+- [CV](../../results/04_Train_Test_CV/thong_ke_cv_folds.csv)
 - [KING khác tập](../../results/04_Train_Test_CV/kiem_chung_king_train_test.csv)
 - [Mã chia mẫu](../../scripts/08_thiet_ke_thuc_nghiem)

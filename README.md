@@ -4,11 +4,11 @@ Nghiên cứu xây dựng panel AIM-SNP từ 1000 Genomes Project (GRCh38), đá
 
 ## Bắt đầu xem hồ sơ
 
-- [Báo cáo tổng hợp](reports/bao_cao_tong_hop.md)
+- [Báo cáo tổng hợp](reports/tong_hop.md)
 - [Cấu hình tối ưu](results/toi_uu/cau_hinh_chon.json)
-- [Danh sách panel SNP](results/phan_cap/)
+- [7 panel SNP tối ưu](results/phan_cap/README.md)
 - [Kết quả Test](results/danh_gia/metrics_test.csv)
-- [Giải thích SHAP](results/giai_thich/snp_quan_trong.csv)
+- [Giải thích SHAP](results/giai_thich/README.md)
 - [Hướng dẫn tái lập](reports/huong_dan_tai_lap.md)
 - [Danh mục kết quả](danh_muc_ket_qua.csv)
 
@@ -33,7 +33,7 @@ Cấu hình chung dùng GST, Top 0,5%, LD 500 kb/r² = 0,5, Top riêng, ANOVA_XG
 
 ## Tái lập và giới hạn
 
-Bộ dữ liệu đầy đủ, genotype, model đã huấn luyện, kết quả theo từng cá thể, danh sách Train/Test và các tệp trung gian dung lượng lớn được lưu tại máy nghiên cứu. Những tệp này cần thiết nếu muốn chạy lại toàn bộ pipeline. Hồ sơ đang nộp dùng để xem phương pháp, cấu hình và kết quả tổng hợp. Checkpoint tham chiếu các tệp cục bộ có thể bao gồm những tệp không được công bố.
+Bộ dữ liệu đầy đủ, genotype, model đã huấn luyện, kết quả theo từng cá thể, danh sách Train/Test và các tệp trung gian dung lượng lớn được lưu tại máy nghiên cứu. Những tệp này cần thiết nếu muốn chạy lại toàn bộ pipeline. Hồ sơ đang nộp dùng để xem phương pháp, cấu hình và kết quả tổng hợp. Checkpoint tham chiếu đường dẫn và SHA-256 của dữ liệu gốc tại máy nghiên cứu. Bản xuất Git đã gộp bảng thống kê trùng nội dung, đổi tên một số tài liệu và giữ 7 panel tối ưu ở dạng CSV có các trường VCF. Các script tái lập vẫn dùng dữ liệu và tên tệp nguyên gốc tại bga-analysis.
 
 Các so sánh CV thuộc giai đoạn phát triển. Tập Test 641 mẫu đã từng được dùng trong thiết kế hai cấp trước đó. Jaccard panel giữa các fold trung bình 0,1871. Cần đánh giá bổ sung trên nguồn dữ liệu độc lập nếu muốn kết luận về khả năng khái quát hóa.
 

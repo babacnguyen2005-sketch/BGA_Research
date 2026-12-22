@@ -1,4 +1,4 @@
-﻿Nhom,Bang,Vi_tri
+Nhom,Bang,Vi_tri
 01_Kiem_chung_du_lieu,01_Kiem_chung_du_lieu/header_manifest.csv,results/01_Kiem_chung_du_lieu/header_manifest.csv
 01_Kiem_chung_du_lieu,01_Kiem_chung_du_lieu/index_query_manifest.csv,results/01_Kiem_chung_du_lieu/index_query_manifest.csv
 01_Kiem_chung_du_lieu,01_Kiem_chung_du_lieu/raw_manifest.csv,results/01_Kiem_chung_du_lieu/raw_manifest.csv
@@ -14,7 +14,7 @@
 03_Panel_tham_chieu,03_Panel_tham_chieu/manifest_kidd55_chinh_thuc.csv,data/processed/panels/manifest_kidd55_chinh_thuc.csv
 03_Panel_tham_chieu,03_Panel_tham_chieu/manifest_seldin128_chinh_thuc.csv,data/processed/panels/manifest_seldin128_chinh_thuc.csv
 03_Panel_tham_chieu,03_Panel_tham_chieu/tong_hop_panel_tham_chieu.csv,results/03_Panel_tham_chieu/tong_hop_panel_tham_chieu.csv
-04_Train_Test_CV,04_Train_Test_CV/bao_cao_cv_folds.csv,results/04_Train_Test_CV/bao_cao_cv_folds.csv
+04_Train_Test_CV,04_Train_Test_CV/thong_ke_cv_folds.csv,results/04_Train_Test_CV/thong_ke_cv_folds.csv
 04_Train_Test_CV,04_Train_Test_CV/kiem_chung_king_train_test.csv,results/04_Train_Test_CV/kiem_chung_king_train_test.csv
 04_Train_Test_CV,04_Train_Test_CV/phan_bo_cv_population.csv,results/04_Train_Test_CV/phan_bo_cv_population.csv
 04_Train_Test_CV,04_Train_Test_CV/phan_bo_population.csv,results/04_Train_Test_CV/phan_bo_population.csv
@@ -122,13 +122,6 @@ phan_cap,phan_cap/panel_26.csv,results/phan_cap/panel_26.csv
 phan_cap,phan_cap/panel_5.csv,results/phan_cap/panel_5.csv
 phan_cap,phan_cap/panel_AFR.csv,results/phan_cap/panel_AFR.csv
 phan_cap,phan_cap/panel_AMR.csv,results/phan_cap/panel_AMR.csv
-phan_cap,phan_cap/panel_baseline_26.csv,results/phan_cap/panel_baseline_26.csv
-phan_cap,phan_cap/panel_baseline_5.csv,results/phan_cap/panel_baseline_5.csv
-phan_cap,phan_cap/panel_baseline_AFR.csv,results/phan_cap/panel_baseline_AFR.csv
-phan_cap,phan_cap/panel_baseline_AMR.csv,results/phan_cap/panel_baseline_AMR.csv
-phan_cap,phan_cap/panel_baseline_EAS.csv,results/phan_cap/panel_baseline_EAS.csv
-phan_cap,phan_cap/panel_baseline_EUR.csv,results/phan_cap/panel_baseline_EUR.csv
-phan_cap,phan_cap/panel_baseline_SAS.csv,results/phan_cap/panel_baseline_SAS.csv
 phan_cap,phan_cap/panel_EAS.csv,results/phan_cap/panel_EAS.csv
 phan_cap,phan_cap/panel_EUR.csv,results/phan_cap/panel_EUR.csv
 phan_cap,phan_cap/panel_SAS.csv,results/phan_cap/panel_SAS.csv
@@ -149,10 +142,10 @@ toi_uu,toi_uu/moc_nb_500.csv,data/processed/phase9/03_top_aim_ld/moc_nb_500.csv
 toi_uu,toi_uu/pareto.csv,results/toi_uu/pareto.csv
 toi_uu,toi_uu/protocol.json,data/processed/phase9/00_thiet_ke/protocol.json
 toi_uu,toi_uu/xep_hang_feature_selection.csv,results/toi_uu/xep_hang_feature_selection.csv
-tong_hop,tong_hop/bao_cao_kich_thuoc_panel.md,reports/bao_cao_kich_thuoc_panel.md
-tong_hop,tong_hop/bao_cao_phan_cap_va_shap.md,reports/bao_cao_phan_cap_va_shap.md
-tong_hop,tong_hop/bao_cao_toi_uu_panel.md,reports/bao_cao_toi_uu_panel.md
-tong_hop,tong_hop/bao_cao_tong_hop.md,reports/bao_cao_tong_hop.md
+tong_hop,tong_hop/kich_thuoc_panel.md,reports/kich_thuoc_panel.md
+tong_hop,tong_hop/phan_cap_va_shap.md,reports/phan_cap_va_shap.md
+tong_hop,tong_hop/toi_uu_panel.md,reports/toi_uu_panel.md
+tong_hop,tong_hop/tong_hop.md,reports/tong_hop.md
 tong_hop,tong_hop/checkpoint_cuc_bo.json,results/tong_hop/checkpoint_cuc_bo.json
 tong_hop,tong_hop/confusion_flat_va_hierarchical.png,reports/confusion_flat_va_hierarchical.png
 tong_hop,tong_hop/huong_dan_tai_lap.md,reports/huong_dan_tai_lap.md
@@ -168,3 +161,4 @@ bo_sung,so_sanh_ngan_sach.csv,results/bo_sung/so_sanh_ngan_sach.csv
 bo_sung,tuning_theo_fold.csv,results/bo_sung/tuning_theo_fold.csv
 bo_sung,tuning_tong_hop.csv,results/bo_sung/tuning_tong_hop.csv
 bo_sung,tuning_tot_nhat.csv,results/bo_sung/tuning_tot_nhat.csv
+04_Train_Test_CV,04_Train_Test_CV/kiem_chung_train_test.json,results/04_Train_Test_CV/kiem_chung_train_test.json
