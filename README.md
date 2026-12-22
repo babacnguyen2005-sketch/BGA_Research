@@ -2,10 +2,6 @@
 
 Nghiên cứu xây dựng panel AIM-SNP từ 1000 Genomes Project (GRCh38), đánh giá các phương pháp lựa chọn SNP, Machine Learning, mô hình phân cấp và SHAP. Hồ sơ này gồm kết quả tổng hợp đã chạy, mã nguồn nghiên cứu và danh sách panel đã chọn.
 
-## Web Demo BGA Atlas
-
-Ứng dụng phân tích SNP/VCF có bản demo tĩnh và chế độ tra cứu SNP tùy chọn trên VCF nguồn. [Hướng dẫn chạy và kiểm thử](website/README.md).
-
 ## Bắt đầu xem hồ sơ
 
 - [Báo cáo tổng hợp](reports/tong_hop.md)
